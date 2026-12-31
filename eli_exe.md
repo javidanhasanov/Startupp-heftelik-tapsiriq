@@ -19,6 +19,7 @@
 > 
 
 ---
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3a3ce8d7-fc65-43b9-a96f-4cc244d2fecb" />
 
 ## HƏFTƏ 3 — `KeyHound` Əsas Brend Paketi (Loqo, Favicon, OpenGraph & Sosial Banner)
 

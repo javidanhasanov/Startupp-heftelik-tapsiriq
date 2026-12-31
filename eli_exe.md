@@ -53,7 +53,7 @@
 
 ## Paket 1 — Əsas Brend, İkon və Sosial Profil Aktivləri
 
-**Emblem Konsepti (təhvilə başlamazdan əvvəl biri seçilib kilidlənir):**
+**Emblem Konsepti (təhvilə başlamazdan əvvəl biri seçilib kilidlənir):(bunlardan birini eli ozun sec!!! hansinda yaxsisansa!)**
 
 * **Seçim A (Yan Profil "Açar-Tazı"):** Sağa baxan kəskin poliqonal doberman/tazı baş profili; çənə altı və ya boyun kəsiyi birbaşa açar dişlərini (`key bitting`) formalaşdırır; göz yerində tək kəskin `#EF4444` vizor xətti. *Kritik şərt:* `16×16 px` ölçüdə əriməməsi üçün açar dişləri maksimum **2 iri həndəsi kəsiklə** məhdudlaşdırılmalıdır.
 * **Seçim B (Ön Simmetrik "Qalxan + Açar Dəliyi"):** Qarşıdan baxan simmetrik tazı başı (dik bucaqlı qulaqlar, qalxan kimi daralan burun); burun-çənə mənfi boşluğu açar dəliyi (`keyhole`) yaradır; göz xəttini kəsən tək bütöv `#EF4444` vizor zolağı. `16×16 px` tablarda və dairəvi avatarlarda ən stabil seçimdir.
